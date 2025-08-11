@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb( 247, 247, 255);
+    margin: auto;
+}
+
+main{
+    margin: auto;
+    padding: 100px;
+    align-items: center;
+    text-align: center;
+
+}
+main > div{
+    background: white;
+    padding: 30px 20px;
+    border-radius: 10px;
+    text-align: center;
+    width: 250px;
+    display: inline-block;
+}
+h1{
+    text-align: center;
+    font-weight: 700px;
+    padding: 40px;
+    color: rgba(132, 132, 148, 1);
+}
+.basic{
+    margin: auto;
+    border-radius:10px;
+    display: inline-block;
+}
+.professional{
+    display: inline-block;
+    background: rgb(155 159 238);
+    color: white;
+    width: 350px;
+}
+.professional p{
+    color: aliceblue ;
+}
+span{
+    font-size: larger;
+}
